@@ -1,0 +1,29 @@
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+p {
+    font-size: 24px;
+}
+
+button {
+    width: 48px;
+    height: 48px;
+    border: none;
+    border-radius: 50%;
+    font-size: 24px;
+    background-color: #185add;
+    color: white;
+}
+
+button:hover {
+    background-color: #051d4d;
+}
+
+#buttons {
+    display: flex;
+    gap: 12px;
+}
